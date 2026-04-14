@@ -1,0 +1,7 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Java (Spring Boot 3.x), Web (React + Vite + TypeScript).
+  Data: MySQL (OLTP), Redis (seckill/limiting), PostgreSQL + pgvector (RAG embeddings).
+  External: OpenAI HTTP API (chat + embeddings); model IDs via environment variables.
+  Secrets (DB passwords, API keys) are never committed; use env vars or local .env.
